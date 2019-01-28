@@ -1,2 +1,2 @@
 1. ลองลงรูป
-![](badbadmaru/mark.jpg)
+![test](badbadmaru/mark.jpg)
